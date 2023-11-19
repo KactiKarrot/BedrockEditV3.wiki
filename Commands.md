@@ -179,8 +179,8 @@ Expands the selection in all directions
 | Argument | Usage |
 |--|--|
 | amount | Amount of blocks to outset selection (defaults to 1) |
-| -h | Only inset horizontally |
-| -v | Only inset vertically |
+| -h | Only outset horizontally |
+| -v | Only outset vertically |
 
 ### Deselect
 Deselects selection (Can also be run as `./desel`)
