@@ -1,6 +1,16 @@
 
 # Commands
-table of contents here
+[General Commands](#general-commands)
+
+[Navigation Commands](#navigation-commands)
+
+[Selection Commands](#selection-commands)
+
+[Clipboard Commands](#clipboard-commands)
+
+[Direct World Manipulation Commands](#direct-world-manipulation-commands)
+
+[Shape Generation Commands](#shape-generation-commands)
 
 ## General Commands
 ### Help
