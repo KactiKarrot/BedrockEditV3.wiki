@@ -163,20 +163,24 @@ Expands the selection
 ### Inset
 Shrinks the selection in all directions
 ```
-./shrink [amount: int]
+./shrink [amount: int] [-hv]
 ```
 | Argument | Usage |
 |--|--|
 | amount | Amount of blocks to inset selection (defaults to 1) |
+| -h | Only inset horizontally |
+| -v | Only inset vertically |
 
 ### Outset
 Expands the selection in all directions
 ```
-./outset [amount: int]
+./outset [amount: int] [-hv]
 ```
 | Argument | Usage |
 |--|--|
 | amount | Amount of blocks to outset selection (defaults to 1) |
+| -h | Only inset horizontally |
+| -v | Only inset vertically |
 
 ### Deselect
 Deselects selection (Can also be run as `./desel`)
