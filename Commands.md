@@ -64,8 +64,8 @@ Undoes the last BedrockEdit command from history.
 ```
 | Argument | Usage |
 |--|--|
-| times| Number of commands to undo (defaults to 1) (NOT DONE) |
-| player | Player to undo commands for (defaults to self) (NOT DONE) |
+| times| Number of commands to undo (defaults to 1) |
+| player | Player to undo commands for (defaults to self) |
 
 ### Redo
 Redoes the last BedrockEdit command from history.
@@ -74,8 +74,8 @@ Redoes the last BedrockEdit command from history.
 ```
 | Argument | Usage |
 |--|--|
-| times| Number of commands to undo (defaults to 1) (NOT DONE) |
-| player | Player to redo commands for (defaults to self) (NOT DONE) |
+| times| Number of commands to undo (defaults to 1) |
+| player | Player to redo commands for (defaults to self) |
 
 ### Clear History
 Clears command history.
@@ -84,7 +84,7 @@ Clears command history.
 ```
 | Argument | Usage |
 |--|--|
-| player | Player to clear history for (defaults to self) (NOT DONE) |
+| player | Player to clear history for (defaults to self) |
 
 ## Navigation Commands (NOT DONE)
 ### Unstuck
