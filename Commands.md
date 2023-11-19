@@ -271,3 +271,75 @@ Stacks the selected region
 
 ## Shape Generation Commands
 ### Cube
+Generates a rectangular prism or cube between Position 1 and Position 2. (Can also be run as `./box`)
+```
+./cube [mode: hollow | filled] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| mode | Whether the cube is hollow or filled in (defaults to filled) |
+| tileName | Block to build cube out of |
+
+### Walls
+Generates four walls between Position 1 and Position 2,
+```
+./walls [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| tileName | Block to build walls out of |
+
+### Cylinder
+Generates a cylinder or circle between Position 1 and Position 2, (Can also be run as `./cyl`)
+```
+./cylinder [direction: ud | ns | ew] [mode: thick | thin | filled] [fillFaces: boolean] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| direction | Direction the faces of the cylinder will face (defaults to ud) |
+| mode | Whether the cylinder has thick or thin edges, or is filled in (defaults to filled) |
+| fillFaces | Whether faces should be filled in |
+| tileName | Block to build cylinder out of |
+
+### Ellipsoid
+Generates an ellipsoid or sphere between Position 1 and Position 2, (Can also be run as `./sphere`)
+```
+./ellipsoid [mode: thick | thin | filled] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| mode | Whether the ellipsoid has thick or thin edges, or is filled in (defaults to filled) |
+| tileName | Block to build ellipsoid out of |
+
+### Dome
+Generates a dome between Position 1 and Position 2.
+```
+./dome [mode: thick | thin | filled] [fillFaces: boolean] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| mode | Whether the dome has thick or thin edges, or is filled in (defaults to filled) |
+| fillFaces | Whether faces should be filled in |
+| tileName | Block to build ellipsoid out of |
+
+### Pyramid
+Generates a pyramid between Position 1 and Position 2. (Can also be run as `./pyr`)
+```
+./pyramid [mode: hollow | filled] [fillFaces: boolean] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| mode | Whether the pyramid should be hollow or filled in (defaults to filled) |
+| fillFaces | Whether faces should be filled in |
+| tileName | Block to build pyramid out of |
+
+### Cone
+Generates a cone between Position 1 and Position 2.
+```
+./cone [mode: hollow | filled] [fillFaces: boolean] [tileName: Block]
+```
+| Argument | Usage |
+|--|--|
+| mode | Whether the cone should be hollow or filled in (defaults to filled) |
+| fillFaces | Whether faces should be filled in |
+| tileName | Block to build cone out of |
