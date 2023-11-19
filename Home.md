@@ -1,6 +1,6 @@
 # Home
 <p>Welcome to the BedrockEditV3 wiki!
-<p>BedrockEditV3 is my interpretation of WorldEdit for Bedrock Edition. While it is based on WorldEdit, there are many changes due to limitations and my own personal preferences. To get started, just install the addon as you would any other addon. When applying the behavior, the resource pack should automatically apply. However, the resource pack is technically optional as it only is used to show selection outlines.
+<p>BedrockEditV3 is my interpretation of WorldEdit for Bedrock Edition. While it is based on WorldEdit, there are many changes due to limitations and my own personal preferences. To get started, just install the addon as you would any other addon. You must also have 'Beta APIs' enabled in the experimental world settings. When applying the behavior, the resource pack should automatically apply. However, the resource pack is technically optional as it only is used to show selection outlines.
 <p>To get started, any player that wants to use BedrockEdit must have the tag 'BEAdmin'. To give you self this tag, run the command `/tag @s add BEAdmin`
 
 ## Selecting regions
